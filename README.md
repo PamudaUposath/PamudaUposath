@@ -4,10 +4,11 @@
 
 <p align="center">
   <a href="https://pamudauposath.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0B7F60?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/pamuda-uposath-goonatilake/"><img src="https://img.shields.io/badge/LinkedIn-0B7F60?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:pamudaugoonatilake@gmail.com"><img src="https://img.shields.io/badge/Email-0B7F60?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://medium.com/@pamudaugoonatilake"><img src="https://img.shields.io/badge/Medium-0B7F60?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://www.youtube.com/c/pamutech"><img src="https://img.shields.io/badge/YouTube-0B7F60?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pamudauposath&label=Profile%20views&color=0B7F60&style=for-the-badge" alt="Profile views" />
 </p>
 
 ## About me
@@ -60,6 +61,9 @@ I play chess and solve puzzles. Here a knight visits all 60 squares of a 3 × 20
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/pamuda-uposath-goonatilake/"><img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@pamudaugoonatilake"><img src="assets/social/medium.svg" width="40" alt="Medium" /></a>
+  <a href="https://www.youtube.com/c/pamutech"><img src="assets/social/youtube.svg" width="40" alt="YouTube" /></a>
   <a href="https://dev.to/pamudauposath"><img src="https://skillicons.dev/icons?i=devto" width="40" alt="Dev.to" /></a>
   <a href="https://twitter.com/goonatilakep"><img src="https://skillicons.dev/icons?i=twitter" width="40" alt="Twitter" /></a>
   <a href="https://instagram.com/pamuda_uposath"><img src="https://skillicons.dev/icons?i=instagram" width="40" alt="Instagram" /></a>
@@ -67,6 +71,5 @@ I play chess and solve puzzles. Here a knight visits all 60 squares of a 3 × 20
 </p>
 
 <p align="center">
-  <i>Learning, building, and sharing along the way.</i><br /><br />
-  <img src="https://komarev.com/ghpvc/?username=pamudauposath&label=Profile%20views&color=0B7F60&style=flat-square" alt="Profile views" />
+  <i>Learning, building, and sharing along the way.</i>
 </p>
