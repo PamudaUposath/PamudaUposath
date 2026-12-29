@@ -20,15 +20,10 @@ TILE_W, TILE_H, LABEL_W = 84, 96, 168
 STYLE = """<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
 .n{fill:#C9DAD7;font-size:12px;text-anchor:middle}.h{fill:#E8F1EE;font-size:15px;font-weight:600}.k{fill:#E9B44C;font-size:13px;font-weight:700}
 .i{animation:in .5s ease-out backwards}@keyframes in{from{opacity:0;transform:translateY(8px)}}
-.up{transform-origin:42px 30px;animation:up 5s ease-in-out infinite}@keyframes up{0%,20%,100%{transform:none}8%{transform:translateY(-4px) scale(1.12)}}
-.ring{fill:#4FD1A5;fill-opacity:.14;stroke:#4FD1A5;stroke-width:2.5;opacity:0;animation:ring 5s ease-out infinite}@keyframes ring{0%,30%,100%{opacity:0}8%{opacity:1}}
-.shine{fill:#fff;opacity:0;animation:shine 5s ease-in-out infinite}@keyframes shine{0%{opacity:0;transform:translateX(-30px) skewX(-18deg)}4%,14%{opacity:.45}18%,100%{opacity:0;transform:translateX(62px) skewX(-18deg)}}
+.ring{fill:#4FD1A5;fill-opacity:.1;stroke:#4FD1A5;stroke-width:1.5;opacity:0;animation:ring 5s ease-out infinite}@keyframes ring{0%,30%,100%{opacity:0}8%{opacity:1}}
 .bar{transform-origin:18px 0;animation:bar 5s ease-in-out infinite backwards}@keyframes bar{0%{transform:scaleX(0);opacity:1}12%,35%{transform:scaleX(1);opacity:1}55%,100%{transform:scaleX(1);opacity:.25}}
-.run{fill:none;stroke:#4FD1A5;stroke-width:2;stroke-linecap:round;stroke-dasharray:18 82;animation:run 4s linear infinite}.gold{stroke:#E9B44C}@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
 .float{animation:float 3.2s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(2px)}50%{transform:translateY(-3px)}}
-.beat{animation:beat 3.2s ease-in-out infinite}@keyframes beat{0%,100%{opacity:.55}50%{opacity:1}}
-.sweep{fill:#4FD1A5;animation:sweep 5s ease-in-out infinite backwards}@keyframes sweep{0%{opacity:0;transform:translateX(-60px) skewX(-18deg)}4%,18%{opacity:.16}24%,100%{opacity:0;transform:translateX(230px) skewX(-18deg)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}.run,.sweep{display:none}}</style>"""
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>"""
 
 
 def wave(row, position=None):
@@ -72,12 +67,9 @@ def tech_tile(tech, row, position):
                    for i, line in enumerate(tech["label"]))
     delay = f'style="animation-delay:{wave(row, position)}"'
     card = f'x="3" y="3" width="{TILE_W - 6}" height="{TILE_H - 6}" rx="12"'
-    body = (f'<clipPath id="tile"><rect x="22" y="10" width="40" height="40" rx="9.4"/></clipPath>'
-            f'<rect {card} fill="#0A1F24" stroke="#1B3A40"/><rect class="ring" {delay} {card}/>'
-            f'<rect class="run" pathLength="100" style="animation-delay:{phase(row, position, 4)}" {card}/>'
-            f'<g class="i" style="animation-delay:{position * 0.06:.2f}s"><g class="up" {delay}>'
-            f'<g class="float" style="animation-delay:{phase(row, position, 3.2)}">{logo(tech["id"])}'
-            f'<g clip-path="url(#tile)"><rect class="shine" {delay} x="22" y="6" width="12" height="48"/></g></g></g>{name}</g>')
+    body = (f'<rect {card} fill="#0A1F24" stroke="#1B3A40"/><rect class="ring" {delay} {card}/>'
+            f'<g class="i" style="animation-delay:{position * 0.06:.2f}s"><g class="float" style="animation-delay:{phase(row, position, 3.2)}">{logo(tech["id"])}'
+            f'</g>{name}</g>')
     (OUT / f'{tech["id"]}.svg').write_text(svg(TILE_W, tech["name"], body), encoding="utf-8", newline="\n")
     tooltip = escape(f'{tech["name"]}: {tech["kind"]}')
     return (f'<a href="{tech["url"]}"><img src="assets/tech/{tech["id"]}.svg" width="{TILE_W}" height="{TILE_H}" '
@@ -89,10 +81,8 @@ def category_row(category, number):
     lines = "".join(f'<text class="h" x="18" y="{54 + 19 * i}">{escape(line)}</text>'
                     for i, line in enumerate(category["category"]))
     card = f'x="3" y="3" width="{LABEL_W - 6}" height="{TILE_H - 6}" rx="12"'
-    body = (f'<clipPath id="card"><rect {card}/></clipPath><rect {card} fill="#123039"/>'
-            f'<g clip-path="url(#card)"><rect class="sweep" style="animation-delay:{wave(number)}" y="0" width="44" height="{TILE_H}"/></g>'
-            f'<rect class="run gold" pathLength="100" style="animation-delay:{phase(number, 0, 4)}" {card}/>'
-            f'<text class="k beat" style="animation-delay:{phase(number, 0, 3.2)}" x="18" y="30">{number:02}</text>{lines}'
+    body = (f'<rect {card} fill="#123039"/>'
+            f'<text class="k" x="18" y="30">{number:02}</text>{lines}'
             f'<rect class="bar" style="animation-delay:{wave(number)}" x="18" y="83" width="{LABEL_W - 36}" height="3" rx="1.5" fill="#4FD1A5"/>')
     name = f"category-{number:02}.svg"
     (OUT / name).write_text(svg(LABEL_W, title, body), encoding="utf-8", newline="\n")

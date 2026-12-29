@@ -1,15 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 84 96" width="84" height="96" role="img"><title>Amazon DynamoDB</title><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
 .n{fill:#C9DAD7;font-size:12px;text-anchor:middle}.h{fill:#E8F1EE;font-size:15px;font-weight:600}.k{fill:#E9B44C;font-size:13px;font-weight:700}
 .i{animation:in .5s ease-out backwards}@keyframes in{from{opacity:0;transform:translateY(8px)}}
-.up{transform-origin:42px 30px;animation:up 5s ease-in-out infinite}@keyframes up{0%,20%,100%{transform:none}8%{transform:translateY(-4px) scale(1.12)}}
-.ring{fill:#4FD1A5;fill-opacity:.14;stroke:#4FD1A5;stroke-width:2.5;opacity:0;animation:ring 5s ease-out infinite}@keyframes ring{0%,30%,100%{opacity:0}8%{opacity:1}}
-.shine{fill:#fff;opacity:0;animation:shine 5s ease-in-out infinite}@keyframes shine{0%{opacity:0;transform:translateX(-30px) skewX(-18deg)}4%,14%{opacity:.45}18%,100%{opacity:0;transform:translateX(62px) skewX(-18deg)}}
+.ring{fill:#4FD1A5;fill-opacity:.1;stroke:#4FD1A5;stroke-width:1.5;opacity:0;animation:ring 5s ease-out infinite}@keyframes ring{0%,30%,100%{opacity:0}8%{opacity:1}}
 .bar{transform-origin:18px 0;animation:bar 5s ease-in-out infinite backwards}@keyframes bar{0%{transform:scaleX(0);opacity:1}12%,35%{transform:scaleX(1);opacity:1}55%,100%{transform:scaleX(1);opacity:.25}}
-.run{fill:none;stroke:#4FD1A5;stroke-width:2;stroke-linecap:round;stroke-dasharray:18 82;animation:run 4s linear infinite}.gold{stroke:#E9B44C}@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
 .float{animation:float 3.2s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(2px)}50%{transform:translateY(-3px)}}
-.beat{animation:beat 3.2s ease-in-out infinite}@keyframes beat{0%,100%{opacity:.55}50%{opacity:1}}
-.sweep{fill:#4FD1A5;animation:sweep 5s ease-in-out infinite backwards}@keyframes sweep{0%{opacity:0;transform:translateX(-60px) skewX(-18deg)}4%,18%{opacity:.16}24%,100%{opacity:0;transform:translateX(230px) skewX(-18deg)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}.run,.sweep{display:none}}</style><clipPath id="tile"><rect x="22" y="10" width="40" height="40" rx="9.4"/></clipPath><rect x="3" y="3" width="78" height="90" rx="12" fill="#0A1F24" stroke="#1B3A40"/><rect class="ring" style="animation-delay:2.60s" x="3" y="3" width="78" height="90" rx="12"/><rect class="run" pathLength="100" style="animation-delay:-2.60s" x="3" y="3" width="78" height="90" rx="12"/><g class="i" style="animation-delay:0.00s"><g class="up" style="animation-delay:2.60s"><g class="float" style="animation-delay:-2.60s"><svg x="22" y="10" width="40" height="40" viewBox="0 0 256 256" fill="none">
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="3" y="3" width="78" height="90" rx="12" fill="#0A1F24" stroke="#1B3A40"/><rect class="ring" style="animation-delay:2.60s" x="3" y="3" width="78" height="90" rx="12"/><g class="i" style="animation-delay:0.00s"><g class="float" style="animation-delay:-2.60s"><svg x="22" y="10" width="40" height="40" viewBox="0 0 256 256" fill="none">
 <rect width="256" height="256" rx="60" fill="#242938"/>
 <path d="M154.197 229.852H156.664L196.925 209.719L197.595 208.772V48.0684L196.925 47.1164L156.664 27H154.167L154.197 229.852Z" fill="#5294CF"/>
 <path d="M101.802 229.852H99.3013L59.0741 209.719L58.2578 208.315L57.8436 48.8869L59.0741 47.1164L99.3013 27H101.833L101.802 229.852Z" fill="#1F5B98"/>
@@ -19,4 +14,4 @@
 <path d="M196.925 165.812L197.047 165.784L218 154.514V132.964L196.925 134.902V165.812Z" fill="#2D72B8"/>
 <path d="M197.047 91.1307L196.925 91.1025V121.899L218 123.869V102.329L197.047 91.1307Z" fill="#2D72B8"/>
 <path d="M197.047 78.1078L218 93.2293V71.8107L196.925 47.1162V77.9869L197.047 78.0291V78.1078Z" fill="#2D72B8"/>
-</svg><g clip-path="url(#tile)"><rect class="shine" style="animation-delay:2.60s" x="22" y="6" width="12" height="48"/></g></g></g><text class="n" x="42" y="66">Amazon</text><text class="n" x="42" y="80">DynamoDB</text></g></svg>
+</svg></g><text class="n" x="42" y="66">Amazon</text><text class="n" x="42" y="80">DynamoDB</text></g></svg>
