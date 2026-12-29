@@ -1,0 +1,81 @@
+[
+  {"category": ["Cloud &", "DevOps"], "technologies": [
+    {"id": "aws", "label": ["AWS"], "name": "Amazon Web Services (AWS)", "kind": "cloud platform", "url": "https://aws.amazon.com/"},
+    {"id": "docker", "label": ["Docker"], "name": "Docker", "kind": "container platform", "url": "https://www.docker.com/"},
+    {"id": "kubernetes", "label": ["Kubernetes"], "name": "Kubernetes", "kind": "container orchestration", "url": "https://kubernetes.io/"},
+    {"id": "linux", "label": ["Linux"], "name": "Linux", "kind": "operating system", "url": "https://www.kernel.org/"},
+    {"id": "github-actions", "label": ["GitHub", "Actions"], "name": "GitHub Actions", "kind": "CI/CD automation", "url": "https://github.com/features/actions"}
+  ]},
+  {"category": ["Programming", "Languages"], "technologies": [
+    {"id": "typescript", "label": ["TypeScript"], "name": "TypeScript", "kind": "programming language", "url": "https://www.typescriptlang.org/"},
+    {"id": "javascript", "label": ["JavaScript"], "name": "JavaScript", "kind": "programming language", "url": "https://developer.mozilla.org/docs/Web/JavaScript"},
+    {"id": "python", "label": ["Python"], "name": "Python", "kind": "programming language", "url": "https://www.python.org/"},
+    {"id": "java", "label": ["Java"], "name": "Java", "kind": "programming language", "url": "https://dev.java/"},
+    {"id": "c", "label": ["C"], "name": "C", "kind": "programming language", "url": "https://en.cppreference.com/w/c"},
+    {"id": "cpp", "label": ["C++"], "name": "C++", "kind": "programming language", "url": "https://isocpp.org/"},
+    {"id": "php", "label": ["PHP"], "name": "PHP", "kind": "programming language", "url": "https://www.php.net/"},
+    {"id": "dart", "label": ["Dart"], "name": "Dart", "kind": "programming language", "url": "https://dart.dev/"}
+  ]},
+  {"category": ["Backend", "Development"], "technologies": [
+    {"id": "nodejs", "label": ["Node.js"], "name": "Node.js", "kind": "JavaScript runtime environment", "url": "https://nodejs.org/"},
+    {"id": "express", "label": ["Express.js"], "name": "Express.js", "kind": "Node.js web framework", "url": "https://expressjs.com/"},
+    {"id": "nestjs", "label": ["NestJS"], "name": "NestJS", "kind": "Node.js server framework", "url": "https://nestjs.com/"},
+    {"id": "fastapi", "label": ["FastAPI"], "name": "FastAPI", "kind": "Python API framework", "url": "https://fastapi.tiangolo.com/"},
+    {"id": "laravel", "label": ["Laravel"], "name": "Laravel", "kind": "PHP web framework", "url": "https://laravel.com/"},
+    {"id": "thunderid", "label": ["ThunderID"], "name": "ThunderID", "kind": "identity and access management platform", "url": "https://thunderid.dev/"}
+  ]},
+  {"category": ["Databases"], "technologies": [
+    {"id": "dynamodb", "label": ["Amazon", "DynamoDB"], "name": "Amazon DynamoDB", "kind": "managed NoSQL database", "url": "https://aws.amazon.com/dynamodb/"},
+    {"id": "mongodb", "label": ["MongoDB"], "name": "MongoDB", "kind": "document database", "url": "https://www.mongodb.com/"},
+    {"id": "postgresql", "label": ["PostgreSQL"], "name": "PostgreSQL", "kind": "relational database", "url": "https://www.postgresql.org/"},
+    {"id": "mysql", "label": ["MySQL"], "name": "MySQL", "kind": "relational database", "url": "https://www.mysql.com/"},
+    {"id": "firebase", "label": ["Firebase"], "name": "Firebase", "kind": "app platform with cloud databases", "url": "https://firebase.google.com/"}
+  ]},
+  {"category": ["Frontend & Web", "Development"], "technologies": [
+    {"id": "react", "label": ["React"], "name": "React", "kind": "user interface library", "url": "https://react.dev/"},
+    {"id": "nextjs", "label": ["Next.js"], "name": "Next.js", "kind": "full-stack web framework", "url": "https://nextjs.org/"},
+    {"id": "tailwindcss", "label": ["Tailwind", "CSS"], "name": "Tailwind CSS", "kind": "utility-first CSS framework", "url": "https://tailwindcss.com/"},
+    {"id": "bootstrap", "label": ["Bootstrap"], "name": "Bootstrap", "kind": "CSS framework", "url": "https://getbootstrap.com/"},
+    {"id": "threejs", "label": ["Three.js"], "name": "Three.js", "kind": "3D graphics library", "url": "https://threejs.org/"},
+    {"id": "html5", "label": ["HTML5"], "name": "HTML5", "kind": "web markup", "url": "https://developer.mozilla.org/docs/Web/HTML"},
+    {"id": "css3", "label": ["CSS3"], "name": "CSS3", "kind": "web styling", "url": "https://developer.mozilla.org/docs/Web/CSS"}
+  ]},
+  {"category": ["AI & Machine", "Learning"], "technologies": [
+    {"id": "scikit-learn", "label": ["scikit-learn"], "name": "scikit-learn", "kind": "machine learning library", "url": "https://scikit-learn.org/"},
+    {"id": "pandas", "label": ["pandas"], "name": "pandas", "kind": "data analysis library", "url": "https://pandas.pydata.org/"},
+    {"id": "opencv", "label": ["OpenCV"], "name": "OpenCV", "kind": "computer vision library", "url": "https://opencv.org/"}
+  ]},
+  {"category": ["AI Agents & LLM", "Integration"], "technologies": [
+    {"id": "langchain", "label": ["LangChain"], "name": "LangChain", "kind": "LLM application framework", "url": "https://www.langchain.com/"},
+    {"id": "ollama", "label": ["Ollama"], "name": "Ollama", "kind": "local LLM runtime and management tool", "url": "https://ollama.com/"},
+    {"id": "mcp", "label": ["MCP"], "name": "Model Context Protocol (MCP)", "kind": "AI integration protocol", "url": "https://modelcontextprotocol.io/"},
+    {"id": "openclaw", "label": ["OpenClaw"], "name": "OpenClaw", "kind": "AI agent", "url": "https://openclaw.ai/"}
+  ]},
+  {"category": ["AI Development &", "Productivity Tools"], "technologies": [
+    {"id": "chatgpt", "label": ["ChatGPT"], "name": "ChatGPT", "kind": "AI assistant", "url": "https://chatgpt.com/"},
+    {"id": "claude", "label": ["Claude"], "name": "Claude", "kind": "AI assistant", "url": "https://claude.ai/"},
+    {"id": "claude-code", "label": ["Claude", "Code"], "name": "Claude Code", "kind": "agentic coding tool", "url": "https://claude.com/product/claude-code"},
+    {"id": "codex", "label": ["OpenAI", "Codex"], "name": "OpenAI Codex", "kind": "AI coding agent", "url": "https://openai.com/codex/"},
+    {"id": "kiro", "label": ["Kiro"], "name": "Kiro", "kind": "AI development environment", "url": "https://kiro.dev/"},
+    {"id": "github-copilot", "label": ["GitHub", "Copilot"], "name": "GitHub Copilot", "kind": "AI coding assistant", "url": "https://github.com/features/copilot"}
+  ]},
+  {"category": ["Mobile", "Development"], "technologies": [
+    {"id": "flutter", "label": ["Flutter"], "name": "Flutter", "kind": "cross-platform application framework", "url": "https://flutter.dev/"}
+  ]},
+  {"category": ["Development", "Tools"], "technologies": [
+    {"id": "git", "label": ["Git"], "name": "Git", "kind": "version control tool", "url": "https://git-scm.com/"},
+    {"id": "vite", "label": ["Vite"], "name": "Vite", "kind": "frontend build tool", "url": "https://vite.dev/"},
+    {"id": "postman", "label": ["Postman"], "name": "Postman", "kind": "API testing tool", "url": "https://www.postman.com/"}
+  ]},
+  {"category": ["UI/UX Design"], "technologies": [
+    {"id": "figma", "label": ["Figma"], "name": "Figma", "kind": "interface design tool", "url": "https://www.figma.com/"},
+    {"id": "stitch", "label": ["Google", "Stitch"], "name": "Google Stitch", "kind": "AI UI design tool", "url": "https://stitch.withgoogle.com/"}
+  ]},
+  {"category": ["Embedded Systems", "& IoT"], "technologies": [
+    {"id": "arduino", "label": ["Arduino"], "name": "Arduino", "kind": "microcontroller platform", "url": "https://www.arduino.cc/"},
+    {"id": "node-red", "label": ["Node-RED"], "name": "Node-RED", "kind": "flow-based IoT programming tool", "url": "https://nodered.org/"}
+  ]},
+  {"category": ["Project","Management"], "technologies": [
+    {"id": "clickup", "label": ["ClickUp"], "name": "ClickUp", "kind": "project management tool", "url": "https://clickup.com/"}
+  ]}
+]
